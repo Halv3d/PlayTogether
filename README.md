@@ -1,1 +1,1 @@
-# PlayTogether
+PlayTogether is a PHP and Microsoft SQL Server sports hub for finding open-play sessions and reserving courts. It supports Player, Venue Manager and Admin roles, responsive UI, account management, session registration, court scheduling, unavailable-hour blocking, receipts and user moderation.
