@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PlayTogether | Sports Hub 2026</title>
+    <link rel="stylesheet" href="project.css" />
+  </head>
+  <body>
+    <nav class="nav">
+      <a class="brand" href="#home">PLAY<span>TOGETHER</span></a>
+      <div class="navlinks">
+        <a class="hide-mobile" href="#open-play">Open Play</a>
+        <a class="hide-mobile" href="#courts">Court Rental</a>
+        <a href="project.php?view=login">Login</a>
+        <a class="btn lime" href="project.php?view=register">Register</a>
+      </div>
+    </nav>
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow">Sports Hub and Community</div>
+          <h1>Play Together.<br />Grow Together.</h1>
+          <p>Discover courts, join open play, and meet players near you.</p>
+          <a class="btn lime" href="#open-play">Explore Open Play</a>
+        </div>
+      </section>
+      <section class="container" id="open-play">
+        <div class="section-head"><h2>Open Play</h2></div>
+        <div class="grid">
+          <article class="card">
+            <div class="card-image pick"><div class="court-lines"></div></div>
+            <div class="card-body">
+              <span class="tag">All Levels</span>
+              <h3>Sunrise Open Play</h3>
+              <div class="meta">Play and Pickle · 2026-10-26</div>
+              <div class="price-row">
+                <span class="price">₱200</span
+                ><a class="btn green" href="project.php?view=open-play"
+                  >View Game</a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-image bad"><div class="court-lines"></div></div>
+            <div class="card-body">
+              <span class="tag">All Levels</span>
+              <h3>ALAB Early Morning</h3>
+              <div class="meta">ALAB Court · 2026-10-26</div>
+              <div class="price-row">
+                <span class="price">₱250</span
+                ><a class="btn green" href="project.php?view=open-play"
+                  >View Game</a
+                >
+              </div>
+            </div>
+          </article>
+          <article
+            class="card"
+            style="
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              text-align: center;
+              padding: 30px;
+              background: var(--lime);
+            "
+          >
+            <div>
+              <div class="eyebrow" style="color: var(--ink)">
+                Join the community
+              </div>
+              <h2>Find your next game</h2>
+              <a class="btn" href="project.php?view=open-play"
+                >Browse sessions</a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="container" id="courts">
+        <div class="section-head"><h2>Court Rental</h2></div>
+        <div class="grid" style="grid-template-columns: 1fr 1fr">
+          <article class="card">
+            <div class="card-image bad"><div class="court-lines"></div></div>
+            <div class="card-body">
+              <h3>ALAB Court</h3>
+              <div class="meta">Open Canal, Imus Cavite</div>
+            </div>
+          </article>
+          <article class="panel" style="background: white">
+            <h3>Reserve a court</h3>
+            <p class="meta">
+              Live court availability and booking are available in the PHP
+              application.
+            </p>
+            <a class="btn green" href="project.php?view=courts"
+              >Open Booking Page</a
+            >
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>PLAYTOGETHER · Sports Hub and Community · 2026</footer>
+  </body>
+</html>
